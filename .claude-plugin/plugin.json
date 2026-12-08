@@ -1,0 +1,6 @@
+{
+  "name": "prompt-bar",
+  "version": "0.1.0",
+  "description": "A bar above the prompt: context and usage rings, prompt cache timer, Master prompt button.",
+  "types": "./types/index.d.ts"
+}
